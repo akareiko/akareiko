@@ -1,7 +1,5 @@
 ### Hi, I'm akareiko 👋
 
-Full-stack developer who builds across the whole stack — web frontends, backend APIs, and applied ML — and ships projects end to end rather than staying in one lane. Recent work spans a job-search automation tool, an EEG-based clinical assistant, and a couple of data-visualization apps.
-
 <!-- Add: location, current role/study, links (LinkedIn, portfolio, email) -->
 
 #### Featured projects
